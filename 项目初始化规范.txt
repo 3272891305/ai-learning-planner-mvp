@@ -1,0 +1,214 @@
+# Sprint 0 - Project Initialization
+
+## Goal
+
+Create the initial project structure and ensure frontend and backend can start successfully.
+
+Do NOT implement business features.
+
+Do NOT connect GitHub API.
+
+Do NOT connect Qwen API.
+
+Do NOT implement RAG.
+
+Only create the foundation.
+
+---
+
+## Tech Stack
+
+Frontend
+
+* Next.js 15
+* TypeScript
+* TailwindCSS
+* shadcn/ui
+* TanStack Query
+* Zustand
+
+Backend
+
+* FastAPI
+* SQLAlchemy
+* PostgreSQL
+
+Deployment
+
+* Docker Compose (local development only)
+
+---
+
+## Project Structure
+
+root/
+
+frontend/
+
+backend/
+
+docs/
+
+---
+
+frontend/
+
+app/
+
+components/
+
+services/
+
+store/
+
+types/
+
+lib/
+
+---
+
+backend/
+
+app/
+
+api/
+
+services/
+
+models/
+
+schemas/
+
+core/
+
+db/
+
+---
+
+## Frontend Requirements
+
+Create Next.js application.
+
+Language:
+
+Chinese (Simplified Chinese)
+
+Create routes:
+
+/
+
+/search
+
+/learning-path
+
+/profile
+
+Create common layout:
+
+Header
+
+Main
+
+Footer
+
+Header contains:
+
+Logo
+
+我的学习
+
+Footer contains:
+
+Copyright
+
+No business logic.
+
+No API calls.
+
+No mock data.
+
+---
+
+## Backend Requirements
+
+Create FastAPI application.
+
+Create health endpoint:
+
+GET /health
+
+Response:
+
+{
+"status": "ok"
+}
+
+Create database connection configuration.
+
+Environment variables:
+
+DATABASE_URL
+
+QWEN_API_KEY
+
+GITHUB_TOKEN
+
+JWT_SECRET
+
+No business endpoints.
+
+---
+
+## Database Requirements
+
+Create PostgreSQL container.
+
+Create migration framework.
+
+Recommended:
+
+Alembic
+
+Do not create business tables yet.
+
+---
+
+## Docker Requirements
+
+Create docker-compose.yml
+
+Services:
+
+frontend
+
+backend
+
+postgres
+
+Requirements:
+
+docker compose up
+
+must start successfully.
+
+---
+
+## Acceptance Criteria
+
+Frontend starts successfully.
+
+Backend starts successfully.
+
+PostgreSQL starts successfully.
+
+GET /health returns status ok.
+
+Frontend routes can be opened.
+
+No TypeScript errors.
+
+No Python errors.
+
+No lint errors.
+
+No business functionality implemented.
